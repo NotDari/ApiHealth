@@ -1,0 +1,47 @@
+{
+	"SDKVersion": 2,
+	"Author": "Dari",
+	"CodePath": "app/app.html",
+	"Description": "An app which retrieves a value from a server and presents it",
+	"Name": "ApiHealth",
+	"Icon": "assets/default",
+	"URL": "",
+	"Version": "1.0.0",
+	"Software": {
+		"MinimumVersion": "5.0"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "10.11"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Category": "Daribear",
+	"CategoryIcon": "assets/daribear-logo",
+	"Actions": [
+        {
+            "Icon": "assets/default",
+            "Name": "ApiHealth",
+            "States": [
+                {
+                    "Image": "assets/default",
+                    "TitleAlignment": "middle",
+                    "FontSize": "0"
+                }, 
+				{
+                    "Image": "assets/cutout",
+                    "TitleAlignment": "middle",
+                    "FontSize": "17"
+                }
+            ],
+            "SupportedInMultiActions": true,
+            "Tooltip": "Send an HTTP request to a remote webhook API.",
+            "UUID": "com.daribear.test.getRequest",
+			"PropertyInspectorPath": "property-inspector/inspector.html"
+        }
+    ]
+}

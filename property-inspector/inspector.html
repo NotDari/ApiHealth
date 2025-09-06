@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta
+          name="viewport"
+          content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,minimal-ui,viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <title>com.daribear.apihealth Property Inspector</title>
+    <link rel="stylesheet" href="../sdpi.css" />
+    
+</head>
+
+<body>
+    <div class="sdpi-wrapper">
+        <!-- Name input -->
+        <div class="sdpi-item">
+            <div data-localize class="sdpi-item-label">Name</div>
+            <input data-localize class="sdpi-item-value submission" id="name" type="text" value="" placeholder="Click Me" />
+        </div>
+
+    <!-- URL input -->
+    <div id="tab2" class="tab-container">
+        <div class="sdpi-item">
+            <div data-localize class="sdpi-item-label" >Url</div>
+            <input data-localize class="sdpi-item-value submission" id="url" type="text" value="" placeholder="Api Url" />
+        </div>
+    </div>
+    <!-- Headers input -->
+    <div type="textarea" class="sdpi-item">
+        <div class="sdpi-item-label">Headers</div>
+        <div class="sdpi-item-value textarea">
+            <textarea
+                      id="headers"
+                      type="textarea"
+                      class="three-lines submission"
+                      placeholder="Enter the Headers here..."></textarea>
+        </div>
+    </div>
+    <!-- Data type dropdown -->
+    <div class="sdpi-item">
+        <div class="sdpi-item-label">Data Type</div>
+        <select class="sdpi-item-value select submission" id="datatype">
+            <option value="Percentage">Percentage</option>
+            <option value="Text">Text</option>
+            <option value="Bool">Bool</option>
+        </select>
+    </div>
+<div >
+    <!-- Timeout input -->
+    <div class="sdpi-heading">Connection Settings</div>
+    <div class="sdpi-item" id="timeoutDiv">
+        <div class="sdpi-item-label">Timeout</div>
+        <input class="sdpi-item-value submission" id="timeout" inputmode="numeric" pattern="[0-9]*" type="number" name="creditcard" max="20=" min="0">
+    </div>
+      <div class="sdpi-item alignTop">
+        <div class="sdpi-item-label empty"></div>
+        <details open class="noInnerMargins">
+          <summary>Timeout Info</summary>
+          <p>Set the connection timeout amount in seconds.</p>
+          <p>The default value is 8 seconds.</p>
+          <p>Max value is 20.</p>
+        </details>
+      </div>
+    <!-- Fail Count input -->
+    <div class="sdpi-item" id="failCountDiv">
+        <div class="sdpi-item-label">Fail Count</div>
+        <input class="sdpi-item-value submission" id="failCount" inputmode="numeric" pattern="[0-9]*" type="number" name="creditcard" max="100" min="0">
+    </div>
+      <div class="sdpi-item alignTop">
+        <div class="sdpi-item-label empty"></div>
+        <details open class="noInnerMargins">
+          <summary>Timeout Info</summary>
+          <p>Set the number of failed attempts before</p>
+          <p>the error shows. The default value is 5</p>
+          <p>Max value is 100.</p>
+        </details>
+      </div>
+</div>
+<!-- Save Button -->
+<div class="sdpi-item">
+    <button
+            class="sdpi-item-value"
+            value="Click Me"
+            data-localize
+            id="saveButton"
+            onclick="save()">
+        Save
+    </button>
+    </div>
+        
+    </div>
+
+    <div class="sdpi-info-label hidden" style="top: -1000" value=""></div>
+
+
+    <script src="../common/common.js"></script>
+    <script src="../common/common_pi.js"></script>
+    <script src="inspector.js"></script>
+
+</body>
+
+</html>
